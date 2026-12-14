@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Urbanist", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0f1115;
+  --color-brand: #2453f0;
+  --color-brand-dark: #1a3dc0;
+  --color-brand-soft: #d9e3ff;
+  --color-brand-tint: #dfe7ff;
+  --color-mist: #eef1f7;
+  --color-slate: #3b4250;
+  --color-muted: #5d6573;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+[id] {
+  scroll-margin-top: 96px;
+}
+
+@media (max-width: 767px) {
+  [id] {
+    scroll-margin-top: 150px;
+  }
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Blue dotted "grain" used in the hero */
+.grain,
+.grain-bottom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-size: 5px 5px;
+}
+.grain {
+  background-image: radial-gradient(rgba(36, 83, 240, 0.75) 1px, transparent 1.5px);
+  mask-image: radial-gradient(ellipse 60% 70% at 85% 45%, #000 0%, rgba(0, 0, 0, 0.5) 40%, transparent 75%);
+}
+.grain-bottom {
+  background-image: radial-gradient(rgba(36, 83, 240, 0.6) 1px, transparent 1.5px);
+  mask-image: radial-gradient(ellipse 45% 60% at 30% 100%, #000 0%, transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
