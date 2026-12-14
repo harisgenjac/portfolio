@@ -19,7 +19,7 @@ export const nav = [
 export const about = {
   lead: 'QA Automation Engineer with 3+ years of experience, now moving into full-stack development. Based in Sarajevo, Bosnia and Herzegovina.',
   paragraphs: [
-    'At OD Have Solution, I work on client projects, writing and maintaining automated tests in TypeScript with Playwright and Cypress, testing REST APIs and validating data with SQL. I work closely with developers, designers and customer teams to make sure features work as intended and issues are caught early.',
+    'At Have Solution, I work on client projects, writing and maintaining automated tests in TypeScript with Playwright and Cypress, testing REST APIs and validating data with SQL. I work closely with developers, designers and customer teams to make sure features work as intended and issues are caught early.',
     'In 2026, I completed a Full-Stack Web Development bootcamp and built Još vrijedi (FoodWise), a B2B marketplace with React, TypeScript, Node.js and PostgreSQL, tested with Playwright and running CI on GitHub Actions. Through QA work and this project, I understand the full web app flow, from planning and design to development, testing and release.',
     "AI is a big part of how I work. I use AI-assisted development daily for planning, coding, debugging and testing, and I've built skills and workflows that speed up test design and everyday tasks for my QA team.",
     "Before tech, I played professional basketball for 8 years in 10 clubs across 5 countries, which taught me discipline, teamwork and how to adapt quickly. I bring a tester's understanding of how software breaks and a developer's drive to build it right — and I'm open to junior developer and QA automation roles.",

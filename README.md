@@ -1,5 +1,7 @@
 # Haris Genjac — Portfolio
 
+Live: https://harisgenjac.vercel.app
+
 ![E2E tests](https://github.com/harisgenjac/portfolio/actions/workflows/tests.yml/badge.svg)
 
 Personal portfolio of Haris Genjac — junior full-stack developer with 3+ years in QA automation.

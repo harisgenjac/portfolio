@@ -48,7 +48,7 @@ export function Hero() {
 
       {/* Hi, I'm */}
       <section id="about" className="relative flex flex-wrap items-end justify-between gap-8 overflow-hidden px-[clamp(20px,4vw,48px)] py-[clamp(32px,5vw,56px)]">
-        <div className="grain-bottom" />
+        <div className="grain-bottom hidden md:block" />
         <div className="relative min-w-0 flex-[1_1_560px]">
           <div className="text-[26px] font-medium text-slate">HI, I&apos;M</div>
           <div className="text-[clamp(40px,6vw,64px)] font-bold leading-[1.05] tracking-[-0.02em]">Haris Genjac</div>
@@ -73,7 +73,7 @@ export function Hero() {
         </div>
         <a
           href="#contact"
-          className="relative flex h-[132px] w-[132px] -rotate-[8deg] flex-col items-center justify-center rounded-full bg-brand text-center text-sm font-bold leading-tight text-white no-underline shadow-[0_0_0_6px_#fff,0_0_0_7.5px_#2453f0]"
+          className="relative hidden h-[132px] w-[132px] -rotate-[8deg] md:flex flex-col items-center justify-center rounded-full bg-brand text-center text-sm font-bold leading-tight text-white no-underline shadow-[0_0_0_6px_#fff,0_0_0_7.5px_#2453f0]"
         >
           OPEN TO
           <br />
