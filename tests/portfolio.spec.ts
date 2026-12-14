@@ -110,6 +110,15 @@ test.describe('Portfolio', () => {
     await expect(page.locator('#projects').getByRole('link', { name: 'GitHub ↗' })).toHaveCount(2) // only the two test-project repo buttons
   })
 
+  test('OPEN TO WORK badge shows on desktop only', async ({ page }, testInfo) => {
+    const badge = page.locator('#about').getByRole('link', { name: /OPEN TO\s*WORK/ })
+    if (testInfo.project.name === 'mobile') {
+      await expect(badge).toBeHidden()
+    } else {
+      await expect(badge).toBeVisible()
+    }
+  })
+
   test('page does not scroll sideways', async ({ page }) => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     expect(overflow).toBeLessThanOrEqual(0)
