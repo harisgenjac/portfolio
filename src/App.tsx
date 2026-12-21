@@ -4,6 +4,8 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { Contact, EducationSkills, Experience, Focus, Projects, Strengths } from './components/Sections'
 import { ArrowUp } from './components/icons'
+// Vite + React (no Next.js, no router): the generic React entry. Rendered once in the App root, so it loads a single time per visit.
+import { Analytics } from '@vercel/analytics/react'
 
 const ids = nav.map((n) => n.id)
 
@@ -31,6 +33,7 @@ export default function App() {
           <ArrowUp />
         </a>
       )}
+      <Analytics />
     </div>
   )
 }
